@@ -71,7 +71,7 @@ Run everything from the repo root, in this order.
 
 ## Contribution statement
 _Each member fills in their own line before submission (due Dec 4)._
-- **Alex Guo:**
+- **Alex Guo:** Data prep (`src/build_sld.py`, `src/build_acs.py`, including the LEHD job and commuting-balance columns); notebook Steps 1-9 and Figs 1-6 (feature comparison, density and income controls, gap summary, dense-but-poorly-connected anomaly check, robustness checks, commuting-balance check); notebook conclusions and limitations; README setup and reproduce instructions.
 - **Saahil Chaddha:**
 - **Aly Elkaffas:** Step 10: residual model, Fig 7 (residual by mixed use), Fig 8 (Cook County residual map) and the supporting checks; README and requirements updates.
 - **Matthew Quarles:**
