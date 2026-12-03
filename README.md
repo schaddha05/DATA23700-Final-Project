@@ -26,7 +26,7 @@ data/raw/         raw downloads (not committed, see below)
 data/processed/   cleaned tables produced by src/ scripts (committed)
 src/              data-prep scripts (build_sld, build_acs)
 notebooks/        analysis notebooks (literate: text + code + figures)
-figures/          exported charts (PNG + interactive HTML)
+figures/          exported charts (PNG)
 ```
 
 ## Setup
