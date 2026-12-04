@@ -65,4 +65,4 @@ Run everything from the repo root, in this order.
 - **Alex Guo:** Data prep: wrote `src/build_sld.py`, including the LEHD job columns and the commuting-balance columns. Notebook Steps 1–5 and Figs 1–3: feature comparison, density and income controls, and the gap summary. README: setup and reproduce instructions
 - **Saahil Chaddha:**  Data prep: wrote `src/build_acs.py`. Notebook Steps 6–9 and Figs 4–6: the dense-but-poorly-connected anomaly check, robustness checks, and the commuting-balance check. Notebook conclusions and limitations
 - **Aly Elkaffas:** Step 10: residual model, Fig 7 (residual by mixed use), and the supporting checks; README and requirements updates.
-- **Matthew Quarles:** Presentation, cleaning and preparing repository, finalizing the reproducibility, asissting with notebook work. 
+- **Matthew Quarles:** Presentation, cleaning and preparing repository, finalizing the reproducibility, assisting with notebook work. 
