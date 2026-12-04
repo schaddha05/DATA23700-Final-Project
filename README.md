@@ -21,11 +21,21 @@ Unit of analysis: 114,860 Census block groups in the 54 U.S. metros of 1M+ peopl
 
 ## Repo layout
 ```
-data/raw/         raw downloads (not committed, see below)
-data/processed/   cleaned tables produced by src/ scripts (committed)
-src/              data-prep scripts (build_sld, build_acs)
-notebooks/        analysis notebooks (literate: text + code + figures)
-figures/          exported charts (PNG)
+README.md           project summary, setup, reproduction steps, contributions
+requirements.txt    Python package requirements
+.gitignore          files excluded from version control
+data/raw/           raw EPA download goes here (not committed; .gitkeep holds the folder)
+data/processed/
+  sld_blockgroups.csv.gz   cleaned EPA block-group table from src/build_sld.py
+  acs_blockgroups.csv.gz   ACS income and commute mode from src/build_acs.py
+src/
+  build_sld.py      cleans the EPA Smart Location Database
+  build_acs.py      pulls ACS tables from the Census API
+notebooks/
+  01_built_environment_vs_car_ownership.ipynb   analysis notebook
+  01_built_environment_vs_car_ownership.html    rendered version with outputs
+figures/            Figs 1-7 as PNGs, saved by the notebook (.gitkeep holds the folder)
+
 ```
 
 ## Setup
