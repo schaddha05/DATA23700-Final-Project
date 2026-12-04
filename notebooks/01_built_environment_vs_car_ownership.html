@@ -8482,7 +8482,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="Which-neighborhood-features-are-most-associated-with-lower-car-ownership?">Which neighborhood features are most associated with lower car ownership?<a class="anchor-link" href="#Which-neighborhood-features-are-most-associated-with-lower-car-ownership?">¶</a></h2><p>We begin by comparing mixed use, population density, street connectivity, and transit access to see which features have the strongest relationship with car ownership. At this stage, we examine each feature separately without accounting for differences in the other characteristics.</p>
-<p><strong>Design choices:</strong></p>
+<h3 id="Figure-1:-Comparing-car-ownership-across-all-four-features">Figure 1: Comparing car ownership across all four features<a class="anchor-link" href="#Figure-1:-Comparing-car-ownership-across-all-four-features">¶</a></h3><p><strong>Design choices:</strong></p>
 <ul>
 <li><strong>Common axes:</strong> Place all four features on the same percentile scale so their relationships with car ownership can be directly compared.</li>
 <li><strong>Distinct colors:</strong> Differentiate the four features and emphasize mixed use with a thicker line, since it is the primary focus of our research.</li>
@@ -8764,7 +8764,7 @@ a.anchor-link {
 <li>Recalculate feature percentiles within each density group. For example, a mixed-use percentile of 90 in the low-density group means that the neighborhood is more mixed-use than 90% of other low-density neighborhoods.</li>
 <li>Compare car ownership within each group to reduce the influence of differences in population density.</li>
 </ul>
-<p><strong>Design choices:</strong></p>
+<h3 id="Figure-2:-Comparing-features-within-density-groups">Figure 2: Comparing features within density groups<a class="anchor-link" href="#Figure-2:-Comparing-features-within-density-groups">¶</a></h3><p><strong>Design choices:</strong></p>
 <ul>
 <li><strong>Small multiples:</strong> Give each feature its own panel to avoid overlapping too many lines in a single chart.</li>
 <li><strong>Shared axes:</strong> Use the same scales across all three panels so readers can directly compare trends.</li>
@@ -9083,7 +9083,7 @@ Block groups missing income: 2.7% (dropped from Steps 5-6)
 <li>Combine these with our three existing density groups, creating nine density-income groups.</li>
 <li>Recalculate feature percentiles within each group. For example, we compare the least and most mixed-use neighborhoods among block groups that are both high-density and higher-income.</li>
 </ul>
-<p><strong>Design choices:</strong></p>
+<h3 id="Figure-3:-Comparing-features-within-density-and-income-groups">Figure 3: Comparing features within density and income groups<a class="anchor-link" href="#Figure-3:-Comparing-features-within-density-and-income-groups">¶</a></h3><p><strong>Design choices:</strong></p>
 <ul>
 <li><strong>Small multiples:</strong> Each row represents an income group, each column represents a built-environment feature, and each line represents a density group.</li>
 <li><strong>Shared axes:</strong> Use the same scales across all nine panels to make comparisons easier.</li>
@@ -9345,7 +9345,7 @@ Block groups missing income: 2.7% (dropped from Steps 5-6)
 <li><strong>Density and income controlled:</strong> Calculate the gap within each of the nine density-income groups, then average the nine gaps.</li>
 </ul>
 <p>For population density itself, we only account for income, since grouping neighborhoods by density would restrict the very characteristic we are trying to examine.</p>
-<p><strong>Design choices:</strong></p>
+<h3 id="Figure-4:-Comparing-gaps-across-levels-of-controls">Figure 4: Comparing gaps across levels of controls<a class="anchor-link" href="#Figure-4:-Comparing-gaps-across-levels-of-controls">¶</a></h3><p><strong>Design choices:</strong></p>
 <ul>
 <li><strong>Common x-axis:</strong> Dots farther to the right indicate larger declines in car ownership.</li>
 <li><strong>Sequential grayscale:</strong> Darker dots represent comparisons that account for more neighborhood characteristics.</li>
@@ -11192,7 +11192,7 @@ Name: points per percentile, dtype: float64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Figure-7:-Does-our-model-underestimate-or-overestimate-car-ownership-in-mixed-use-neighborhoods?">Figure 7: Does our model underestimate or overestimate car ownership in mixed-use neighborhoods?<a class="anchor-link" href="#Figure-7:-Does-our-model-underestimate-or-overestimate-car-ownership-in-mixed-use-neighborhoods?">¶</a></h3><p>We group neighborhoods by mixed-use percentile and examine their average residuals to see whether the model consistently overestimates or underestimates car ownership as mixed use increases.</p>
+<h3 id="Figure-7:-Comparing-model-residuals-across-mixed-use-percentiles">Figure 7: Comparing model residuals across mixed-use percentiles<a class="anchor-link" href="#Figure-7:-Comparing-model-residuals-across-mixed-use-percentiles">¶</a></h3><p>We group neighborhoods by mixed-use percentile and examine their average residuals to see whether the model consistently overestimates or underestimates car ownership as mixed use increases.</p>
 <p><strong>Design choices:</strong></p>
 <ul>
 <li><strong>Common axes:</strong> Show how the difference between actual and predicted car ownership changes across mixed-use percentiles.</li>
