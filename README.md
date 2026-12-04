@@ -62,7 +62,7 @@ Run everything from the repo root, in this order.
 - U.S. Census Bureau. ACS 2014-2018 5-year estimates, tables B19013 and B08301 (joined on `geoid`).
 
 ## Contribution statement
-- **Alex Guo:** Data prep: wrote `src/build_sld.py`, including the LEHD job columns and the commuting-balance columns. Notebook Steps 1–5 and Figs 1–3: feature comparison, density and income controls, and the gap summary. README: setup and reproduce instructions
-- **Saahil Chaddha:**  Data prep: wrote `src/build_acs.py`. Notebook Steps 6–9 and Figs 4–6: the dense-but-poorly-connected anomaly check, robustness checks, and the commuting-balance check. Notebook conclusions and limitations
-- **Aly Elkaffas:** Step 10: residual model, Fig 7 (residual by mixed use), and the supporting checks; README and requirements updates.
-- **Matthew Quarles:** Presentation, cleaning and preparing repository, finalizing the reproducibility, assisting with notebook work. 
+- **Alex Guo:** Data prep: wrote `src/build_sld.py`, including the LEHD job columns and the commuting-balance columns. Notebook Steps 1 (Build) –5 (Accounting for Household Income) and Figs 1–3: feature comparison, density and income controls, and the gap summary. README: setup and reproduce instructions
+- **Saahil Chaddha:**  Data prep: wrote `src/build_acs.py`. Notebook Steps 6 (Robustness Checking)–9 (Analyzing Mixed-Use EPA Definition) and Figs 4–6: the dense-but-poorly-connected anomaly check, robustness checks, and the commuting-balance check. Notebook conclusions and limitations
+- **Aly Elkaffas:**: residual model, Fig 7 (residual by mixed use), and the supporting checks; README and requirements updates.
+- **Matthew Quarles:** Presentation, cleaning and preparing repository, finalizing the reproducibility, assisting with notebook work, worked on the conclusions, limitations, future work, AI disclaimer. 
